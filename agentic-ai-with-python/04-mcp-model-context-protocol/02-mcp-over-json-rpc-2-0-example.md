@@ -364,5 +364,5 @@ The MCP interaction could conceptually be:
    send_customer_alert(...)
 ```
 
-So **MCP isn't simply "an API over JSON-RPC."** It defines a standardized way for an AI application to discover and interact with **tools, resources, and prompts**, with JSON-RPC providing the underlying RPC message structure.
+So **MCP isn't simply "an API over JSON-RPC."** It defines a standardized way for an AI application to discover and interact with **tools, resources, and prompts**, with JSON-RPC providing the underlying RPC message structure
 
